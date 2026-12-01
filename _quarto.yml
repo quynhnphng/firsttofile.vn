@@ -11,6 +11,7 @@ project:
     - "assets/*.css"
     - "assets/*.jpg"
     - "assets/*.webp"
+    - "series/images/*"
 
 website:
   title: "Quynh Nguyen Phuong"

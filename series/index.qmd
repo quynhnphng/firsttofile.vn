@@ -3,4 +3,22 @@ title: "First to File"
 subtitle: "One Vietnam trademark development a week, in plain English."
 ---
 
-This page is being written. It will be ready for your review soon.
+```{=html}
+<div class="note-list">
+  <a class="note-card" href="who-owns-your-brand-name.html">
+    <picture>
+      <source srcset="images/who-owns-your-brand-name.webp" type="image/webp">
+      <img src="images/who-owns-your-brand-name.jpg" width="1600" height="900" loading="lazy"
+           alt="Two queue tickets: number 01, filed first by someone else, and number 02, your brand.">
+    </picture>
+    <div class="note-card-text">
+      <p class="note-date">1 December 2026 · Short read</p>
+      <h2>Who Really Owns Your Brand Name?</h2>
+      <p>In Vietnam, trademark rights usually go to whoever files first, not whoever used the name first. Three quick steps to protect your brand.</p>
+      <span class="note-more">Read the note &rarr;</span>
+    </div>
+  </a>
+</div>
+```
+
+The weekly issues are being prepared. Short notes like the one above will appear here in the meantime.

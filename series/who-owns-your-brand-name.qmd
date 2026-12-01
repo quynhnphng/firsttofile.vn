@@ -1,0 +1,50 @@
+---
+title: "Who Really Owns Your Brand Name?"
+subtitle: "It might not be you. A two-minute read for small business owners."
+date: 2026-12-01
+date-format: "D MMMM YYYY"
+description: "In Vietnam, trademark rights usually go to whoever files first, not whoever used the name first. Three quick steps to protect your brand."
+image: images/who-owns-your-brand-name-share.jpg
+image-alt: "Two queue tickets: number 01, filed first by someone else, and number 02, your brand."
+---
+
+```{=html}
+<figure class="note-hero">
+  <picture>
+    <source srcset="images/who-owns-your-brand-name.webp" type="image/webp">
+    <img src="images/who-owns-your-brand-name.jpg" width="1600" height="900"
+         alt="Two queue tickets: number 01, filed first by someone else, and number 02, your brand.">
+  </picture>
+  <figcaption>Illustration: original design for this site.</figcaption>
+</figure>
+```
+
+::: {.note-body}
+
+You picked the name, designed the logo and won loyal customers. Surely the brand is yours? In Vietnam, not necessarily.
+
+Vietnam follows a first-to-file rule. In most cases, trademark rights go to whoever files first, not whoever used the name first. If a competitor, a distributor or a complete stranger files before you, they may gain the right to stop you from using your own name.
+
+This happens more often than owners expect, especially when a business starts to grow or talks to new partners.
+
+The good news: protection is within reach for small businesses. A registered trademark in Vietnam lasts ten years from the filing date and can be renewed indefinitely.
+
+**Three quick steps:**
+
+1. Search official databases before you launch a name.
+2. File early, ideally before you share your plans.
+3. Cover the goods and services you actually sell.
+
+Your name is an asset. Treat it like one.
+
+:::
+
+::: {.note-foot}
+
+**Sources.** Law on Intellectual Property, Article 90 (first-to-file principle) and Article 93, clause 6 (ten-year term, renewable for further ten-year terms), as consolidated after Law No. 131/2025/QH15. [Consolidated text on the Government portal](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/160-vbhn-vpqh.signed.pdf){target="_blank" rel="noopener"}.
+
+Checked against the law in force on 1 December 2026. General information only, not legal advice.
+
+[Planning a trademark in Vietnam? Book a free 15-minute call](../contact.html){.btn-jade}
+
+:::
