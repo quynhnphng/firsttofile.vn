@@ -6,6 +6,7 @@ date-format: "D MMMM YYYY"
 description: "In Vietnam, trademark rights usually go to whoever files first, not whoever used the name first. Three quick steps to protect your brand."
 image: images/who-owns-your-brand-name-share.jpg
 image-alt: "Two queue tickets: number 01, filed first by someone else, and number 02, your brand."
+body-classes: note-page
 ---
 
 ```{=html}
